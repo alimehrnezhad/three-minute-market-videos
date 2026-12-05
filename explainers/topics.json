@@ -54,6 +54,13 @@
    "status": "published",
    "file": "shorts/explainers/2026-12-03_what-is-a-recession.mp4",
    "url": "https://www.youtube.com/shorts/L_Vjrxes1PY"
+  },
+  {
+   "date": "2026-12-06",
+   "lesson": 8,
+   "topic": "What is the fear gauge (VIX)?",
+   "status": "scheduled",
+   "file": "shorts/explainers/2026-12-06_what-is-the-vix.mp4"
   }
  ]
 }
